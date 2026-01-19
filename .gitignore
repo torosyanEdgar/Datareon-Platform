@@ -2,5 +2,5 @@
 build/
 devData/
 devConfig/* Версия.json
-developerConfig_*.json
+developerConfig_0*.json
 dev_*
